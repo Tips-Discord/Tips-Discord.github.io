@@ -61,7 +61,7 @@
         }
     </script>
 
-    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.1.0/css/all.css" defer/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rizmyabdulla/fontawesome-pro@main/releases/v7.2.0/css/fontawesome.css" defer/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
@@ -2483,7 +2483,7 @@
                     if (e.key !== 'Tab') return;
                     const focusableElements = modalContent.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
                     if (focusableElements.length === 0) { e.preventDefault(); return; }
-                    const firstFocusableElement = focusableElements;
+                    const firstFocusableElement = focusableElements[0];
                     const lastFocusableElement = focusableElements[focusableElements.length - 1];
 
                     if (e.shiftKey) {
